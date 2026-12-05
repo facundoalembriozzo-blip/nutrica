@@ -4,6 +4,19 @@
 # Requiere: JDK 17 y Android SDK/NDK (ver README).
 set -euo pipefail
 cd "$(dirname "$0")/../.."
+# Windows limita las rutas a 260 caracteres y algunos módulos C++ (reanimated) las superan.
+# Solución sin permisos de administrador: compilar desde una unidad virtual (subst) que apunta a la
+# carpeta padre; conviene que la carpeta del proyecto tenga un nombre corto (por ejemplo C:/Users/vos/nd).
+if [ -n "${WINDIR:-}" ] && [ -z "${NUTRICA_SUBST:-}" ]; then
+  DRIVE="${NUTRICA_DRIVE:-N:}"
+  NAME="$(basename "$PWD")"
+  cmd //c "subst $DRIVE /d" >/dev/null 2>&1 || true
+  cmd //c "subst $DRIVE $(cygpath -w "$(dirname "$PWD")")"
+  trap 'cmd //c "subst $DRIVE /d" >/dev/null 2>&1 || true' EXIT
+  export NUTRICA_SUBST=1
+  ( cd "/${DRIVE%:}/$NAME" && bash scripts/android/build.sh )
+  exit $?
+fi
 export JAVA_HOME="${JAVA_HOME:-/c/Users/facun/nutrica-toolchain/jdk/jdk-17.0.21.1+2}"
 export ANDROID_HOME="${ANDROID_HOME:-$LOCALAPPDATA/Android/Sdk}"
 export ANDROID_SDK_ROOT="$ANDROID_HOME"
