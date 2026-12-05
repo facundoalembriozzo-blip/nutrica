@@ -1,0 +1,3616 @@
+{
+ "generatedAt": "2026-12-05",
+ "license": "USDA FoodData Central — dominio público (CC0 1.0)",
+ "foods": [
+  {
+   "key": "fdc:168878",
+   "name": "Arroz blanco cocido",
+   "aliases": [
+    "arroz"
+   ],
+   "category": "Cereales",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 168878,
+    "description": "Rice, white, long-grain, regular, enriched, cooked"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 2.69,
+    "fat": 0.28,
+    "carbs": 28.17,
+    "kcal": 130,
+    "sugars": 0.05,
+    "fiber": 0.4,
+    "sodium": 1,
+    "satFat": 0.077
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 taza",
+     "grams": 158,
+     "original": "1 cup"
+    }
+   ]
+  },
+  {
+   "key": "fdc:169704",
+   "name": "Arroz integral cocido",
+   "aliases": [
+    "arroz integral"
+   ],
+   "category": "Cereales",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 169704,
+    "description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 2.74,
+    "fat": 0.97,
+    "carbs": 25.58,
+    "kcal": 123,
+    "sugars": 0.24,
+    "fiber": 1.6,
+    "sodium": 4,
+    "satFat": 0.26
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 taza",
+     "grams": 202,
+     "original": "1 cup"
+    }
+   ]
+  },
+  {
+   "key": "fdc:169737",
+   "name": "Fideos secos cocidos (sin sal)",
+   "aliases": [
+    "fideos",
+    "pasta",
+    "tallarines",
+    "spaghetti"
+   ],
+   "category": "Cereales",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 169737,
+    "description": "Pasta, cooked, enriched, without added salt"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 5.8,
+    "fat": 0.93,
+    "carbs": 30.86,
+    "kcal": 158,
+    "sugars": 0.56,
+    "fiber": 1.8,
+    "sodium": 1,
+    "satFat": 0.176
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:169728",
+   "name": "Pasta fresca cocida",
+   "aliases": [
+    "pasta fresca",
+    "fideos frescos"
+   ],
+   "category": "Cereales",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 169728,
+    "description": "Pasta, fresh-refrigerated, plain, cooked"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 5.15,
+    "fat": 1.05,
+    "carbs": 24.93,
+    "kcal": 131,
+    "sugars": null,
+    "fiber": null,
+    "sodium": 6,
+    "satFat": 0.15
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "2 onzas",
+     "grams": 128,
+     "original": "2 oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:2708722",
+   "name": "Ñoquis de papa",
+   "aliases": [
+    "ñoquis",
+    "noquis",
+    "gnocchi"
+   ],
+   "category": "Cereales",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "FNDDS (2024-10-31)",
+    "fdcId": 2708722,
+    "description": "Gnocchi, potato"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 2.44,
+    "fat": 6.33,
+    "carbs": 17.2,
+    "kcal": 135,
+    "sugars": 0.99,
+    "fiber": 1,
+    "sodium": 279,
+    "satFat": 3.42
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 unidad",
+     "grams": 26,
+     "original": "1 piece"
+    },
+    {
+     "label": "1 taza",
+     "grams": 188,
+     "original": "1 cup"
+    }
+   ]
+  },
+  {
+   "key": "fdc:2708374",
+   "name": "Polenta cocida (sin grasa agregada)",
+   "aliases": [
+    "polenta"
+   ],
+   "category": "Cereales",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "FNDDS (2024-10-31)",
+    "fdcId": 2708374,
+    "description": "Cornmeal mush, no added fat"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 1.12,
+    "fat": 0.28,
+    "carbs": 12.47,
+    "kcal": 58,
+    "sugars": 0.25,
+    "fiber": 0.6,
+    "sodium": 71,
+    "satFat": 0.035
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:169705",
+   "name": "Avena arrollada",
+   "aliases": [
+    "avena"
+   ],
+   "category": "Cereales",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 169705,
+    "description": "Oats (Includes foods for USDA's Food Distribution Program)"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 16.89,
+    "fat": 6.9,
+    "carbs": 66.27,
+    "kcal": 389,
+    "sugars": null,
+    "fiber": 10.6,
+    "sodium": 2,
+    "satFat": 1.217
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 taza",
+     "grams": 156,
+     "original": "1 cup"
+    }
+   ]
+  },
+  {
+   "key": "fdc:172675",
+   "name": "Pan francés",
+   "aliases": [
+    "pan",
+    "flauta",
+    "baguette",
+    "mignon"
+   ],
+   "category": "Panes",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 172675,
+    "description": "Bread, french or vienna (includes sourdough)"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 10.75,
+    "fat": 2.42,
+    "carbs": 51.88,
+    "kcal": 272,
+    "sugars": 4.62,
+    "fiber": 2.2,
+    "sodium": 602,
+    "satFat": 0.529
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 onza",
+     "grams": 28.35,
+     "original": "1 oz"
+    },
+    {
+     "label": "1 rebanada",
+     "grams": 139,
+     "original": "1 slice"
+    }
+   ]
+  },
+  {
+   "key": "fdc:174924",
+   "name": "Pan de molde blanco",
+   "aliases": [
+    "pan lactal",
+    "pan de molde"
+   ],
+   "category": "Panes",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 174924,
+    "description": "Bread, white, commercially prepared (includes soft bread crumbs)"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 8.85,
+    "fat": 3.33,
+    "carbs": 49.42,
+    "kcal": 266,
+    "sugars": 5.67,
+    "fiber": 2.7,
+    "sodium": 490,
+    "satFat": 0.698
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 rebanada",
+     "grams": 29,
+     "original": "1 slice"
+    },
+    {
+     "label": "1 onza",
+     "grams": 28.35,
+     "original": "1 oz"
+    },
+    {
+     "label": "1 rebanada",
+     "grams": 25,
+     "original": "1 slice"
+    }
+   ]
+  },
+  {
+   "key": "fdc:172688",
+   "name": "Pan integral de molde",
+   "aliases": [
+    "pan integral"
+   ],
+   "category": "Panes",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 172688,
+    "description": "Bread, whole-wheat, commercially prepared"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 12.45,
+    "fat": 3.5,
+    "carbs": 42.71,
+    "kcal": 252,
+    "sugars": 4.34,
+    "fiber": 6,
+    "sodium": 455,
+    "satFat": 0.722
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 rebanada",
+     "grams": 32,
+     "original": "1 slice"
+    },
+    {
+     "label": "1 onza",
+     "grams": 28.35,
+     "original": "1 oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:172796",
+   "name": "Pan de hamburguesa / pancho",
+   "aliases": [
+    "pan de pancho",
+    "pan hamburguesa"
+   ],
+   "category": "Panes",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 172796,
+    "description": "Rolls, hamburger or hotdog, plain"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 9.77,
+    "fat": 3.91,
+    "carbs": 50.12,
+    "kcal": 279,
+    "sugars": 7.28,
+    "fiber": 1.8,
+    "sodium": 494,
+    "satFat": 0.842
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 onza",
+     "grams": 28.35,
+     "original": "1 oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:174987",
+   "name": "Medialuna de manteca (equivalente: croissant de manteca)",
+   "aliases": [
+    "medialuna",
+    "medialunas",
+    "croissant"
+   ],
+   "category": "Panes",
+   "state": "listo",
+   "match": "approx",
+   "note": "USDA no tiene medialunas argentinas; se usa \"Croissants, butter\". Las medialunas de grasa o con almíbar pueden diferir.",
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 174987,
+    "description": "Croissants, butter"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 8.2,
+    "fat": 21,
+    "carbs": 45.8,
+    "kcal": 406,
+    "sugars": 11.26,
+    "fiber": 2.6,
+    "sodium": 384,
+    "satFat": 11.659
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 onza",
+     "grams": 28.35,
+     "original": "1 oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:172746",
+   "name": "Galletitas de agua (tipo saladas)",
+   "aliases": [
+    "galletitas de agua",
+    "crackers"
+   ],
+   "category": "Panes",
+   "state": "listo",
+   "match": "approx",
+   "note": "Equivalente USDA \"Crackers, saltines\". Las marcas argentinas varían: preferí escanear el paquete.",
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 172746,
+    "description": "Crackers, saltines (includes oyster, soda, soup)"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 9.46,
+    "fat": 8.64,
+    "carbs": 74.05,
+    "kcal": 418,
+    "sugars": 1.29,
+    "fiber": 2.8,
+    "sodium": 941,
+    "satFat": 1.653
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "0,5 onzas",
+     "grams": 14.2,
+     "original": "0.5 oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:2708711",
+   "name": "Empanada de carne",
+   "aliases": [
+    "empanada",
+    "empanadas"
+   ],
+   "category": "Comidas",
+   "state": "cocido",
+   "match": "approx",
+   "note": "Registro USDA FNDDS \"Empanada, beef\". La receta, la masa y la cocción (horno o frita) cambian mucho el valor.",
+   "source": {
+    "db": "usda",
+    "dataset": "FNDDS (2024-10-31)",
+    "fdcId": 2708711,
+    "description": "Empanada, beef"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 12.09,
+    "fat": 19.2,
+    "carbs": 27.45,
+    "kcal": 333,
+    "sugars": 2.1,
+    "fiber": 1.6,
+    "sodium": 459,
+    "satFat": 6.915
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:2708713",
+   "name": "Empanada de pollo",
+   "aliases": [
+    "empanada",
+    "empanadas"
+   ],
+   "category": "Comidas",
+   "state": "cocido",
+   "match": "approx",
+   "note": "Registro USDA FNDDS \"Empanada, chicken\". Puede diferir de la receta argentina.",
+   "source": {
+    "db": "usda",
+    "dataset": "FNDDS (2024-10-31)",
+    "fdcId": 2708713,
+    "description": "Empanada, chicken"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 12.57,
+    "fat": 16.46,
+    "carbs": 27.45,
+    "kcal": 309,
+    "sugars": 2.1,
+    "fiber": 1.6,
+    "sodium": 460,
+    "satFat": 5.634
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:2708710",
+   "name": "Empanada sin carne (verdura / queso)",
+   "aliases": [
+    "empanada",
+    "empanadas",
+    "humita"
+   ],
+   "category": "Comidas",
+   "state": "cocido",
+   "match": "approx",
+   "note": "Registro USDA FNDDS \"Empanada, no meat\".",
+   "source": {
+    "db": "usda",
+    "dataset": "FNDDS (2024-10-31)",
+    "fdcId": 2708710,
+    "description": "Empanada, no meat"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 5.75,
+    "fat": 13.16,
+    "carbs": 31.5,
+    "kcal": 265,
+    "sugars": 2.56,
+    "fiber": 3.4,
+    "sodium": 399,
+    "satFat": 4.589
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:2706089",
+   "name": "Milanesa de pollo (equivalente: filet de pollo empanado)",
+   "aliases": [
+    "milanesa",
+    "milanesas",
+    "milanesa de pollo",
+    "suprema"
+   ],
+   "category": "Comidas",
+   "state": "cocido",
+   "match": "approx",
+   "note": "USDA no tiene milanesa argentina; se usa \"Chicken fillet, breaded\". Para milanesa de carne, cargala como receta o escaneá el envase.",
+   "source": {
+    "db": "usda",
+    "dataset": "FNDDS (2024-10-31)",
+    "fdcId": 2706089,
+    "description": "Chicken fillet, breaded"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 14.62,
+    "fat": 13.58,
+    "carbs": 14.86,
+    "kcal": 240,
+    "sugars": 0.57,
+    "fiber": 1.7,
+    "sodium": 527,
+    "satFat": 2.437
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 filet",
+     "grams": 120,
+     "original": "1 fillet"
+    }
+   ]
+  },
+  {
+   "key": "fdc:171477",
+   "name": "Pechuga de pollo asada (sin piel)",
+   "aliases": [
+    "pollo",
+    "pechuga"
+   ],
+   "category": "Carnes",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 171477,
+    "description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 31.02,
+    "fat": 3.57,
+    "carbs": 0,
+    "kcal": 165,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 74,
+    "satFat": 1.01
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:172388",
+   "name": "Muslo de pollo asado (sin piel)",
+   "aliases": [
+    "pollo",
+    "muslo",
+    "pata muslo"
+   ],
+   "category": "Carnes",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 172388,
+    "description": "Chicken, broilers or fryers, thigh, meat only, cooked, roasted"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 24.76,
+    "fat": 8.15,
+    "carbs": 0,
+    "kcal": 179,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 106,
+    "satFat": 2.311
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "3 onzas",
+     "grams": 85,
+     "original": "3 oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:168677",
+   "name": "Asado de tira / costilla vacuna asada (carne y grasa)",
+   "aliases": [
+    "asado",
+    "tira de asado",
+    "costilla"
+   ],
+   "category": "Carnes",
+   "state": "cocido",
+   "match": "approx",
+   "note": "Equivalente USDA \"Beef, rib, whole (ribs 6-12), lean and fat, cooked, roasted\". El corte y la grasa del asado argentino varían.",
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 168677,
+    "description": "Beef, rib, whole (ribs 6-12), separable lean and fat, trimmed to 1/8\" fat, choice, cooked, roasted"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 22.6,
+    "fat": 29.79,
+    "carbs": 0,
+    "kcal": 365,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 64,
+    "satFat": 12.01
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "3 onzas",
+     "grams": 85,
+     "original": "3 oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:168611",
+   "name": "Vacío / bife magro a la parrilla",
+   "aliases": [
+    "vacio",
+    "bife",
+    "carne",
+    "entraña"
+   ],
+   "category": "Carnes",
+   "state": "cocido",
+   "match": "approx",
+   "note": "Equivalente USDA \"Beef, flank, steak, lean only, broiled\".",
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 168611,
+    "description": "Beef, flank, steak, separable lean only, trimmed to 0\" fat, choice, cooked, broiled"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 27.82,
+    "fat": 8.32,
+    "carbs": 0,
+    "kcal": 194,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 56,
+    "satFat": 3.452
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "3 onzas",
+     "grams": 85,
+     "original": "3 oz"
+    },
+    {
+     "label": "1 bife",
+     "grams": 387,
+     "original": "1 steak"
+    }
+   ]
+  },
+  {
+   "key": "fdc:174036",
+   "name": "Carne picada común (80/20) cruda",
+   "aliases": [
+    "carne picada",
+    "picada"
+   ],
+   "category": "Carnes",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 174036,
+    "description": "Beef, ground, 80% lean meat / 20% fat, raw"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 17.17,
+    "fat": 20,
+    "carbs": 0,
+    "kcal": 254,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 66,
+    "satFat": 7.581
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "4 onzas",
+     "grams": 113,
+     "original": "4 oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:171797",
+   "name": "Hamburguesa de carne (80/20) cocida",
+   "aliases": [
+    "hamburguesa"
+   ],
+   "category": "Carnes",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 171797,
+    "description": "Beef, ground, 80% lean meat / 20% fat, patty, cooked, broiled"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 25.75,
+    "fat": 17.78,
+    "carbs": 0,
+    "kcal": 270,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 75,
+    "satFat": 6.764
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "3 onzas",
+     "grams": 85,
+     "original": "3 oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:168233",
+   "name": "Bondiola / lomo de cerdo asado (magro)",
+   "aliases": [
+    "cerdo",
+    "bondiola",
+    "lomo de cerdo"
+   ],
+   "category": "Carnes",
+   "state": "cocido",
+   "match": "approx",
+   "note": "Equivalente USDA \"Pork, fresh, loin, lean only, roasted\".",
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 168233,
+    "description": "Pork, fresh, loin, whole, separable lean only, cooked, roasted"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 28.62,
+    "fat": 9.63,
+    "carbs": 0,
+    "kcal": 209,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 58,
+    "satFat": 3.51
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "3 onzas",
+     "grams": 85,
+     "original": "3 oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:173859",
+   "name": "Chorizo de cerdo crudo",
+   "aliases": [
+    "chorizo",
+    "choripan"
+   ],
+   "category": "Carnes",
+   "state": "crudo",
+   "match": "approx",
+   "note": "Registro USDA \"Sausage, pork, chorizo, raw\". El chorizo parrillero argentino puede diferir.",
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 173859,
+    "description": "Sausage, pork, chorizo, link or ground, raw"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 13.63,
+    "fat": 25.1,
+    "carbs": 3.78,
+    "kcal": 296,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 788,
+    "satFat": 8.595
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 onza",
+     "grams": 28.35,
+     "original": "1 oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:171618",
+   "name": "Morcilla",
+   "aliases": [
+    "morcilla"
+   ],
+   "category": "Carnes",
+   "state": "listo",
+   "match": "approx",
+   "note": "Registro USDA \"Blood sausage\".",
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 171618,
+    "description": "Blood sausage"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 14.6,
+    "fat": 34.5,
+    "carbs": 1.29,
+    "kcal": 379,
+    "sugars": 1.29,
+    "fiber": 0,
+    "sodium": 680,
+    "satFat": 13.4
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "4 rebanadas",
+     "grams": 100,
+     "original": "4 slices"
+    }
+   ]
+  },
+  {
+   "key": "fdc:173864",
+   "name": "Jamón cocido en fetas",
+   "aliases": [
+    "jamon",
+    "jamón cocido"
+   ],
+   "category": "Carnes",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 173864,
+    "description": "Ham, sliced, regular (approximately 11% fat)"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 16.6,
+    "fat": 8.8,
+    "carbs": 3.63,
+    "kcal": 164,
+    "sugars": 1,
+    "fiber": 1.3,
+    "sodium": 814,
+    "satFat": 0.5
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 rebanada",
+     "grams": 28,
+     "original": "1 slice"
+    }
+   ]
+  },
+  {
+   "key": "fdc:171287",
+   "name": "Huevo entero crudo",
+   "aliases": [
+    "huevo",
+    "huevos"
+   ],
+   "category": "Huevos",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 171287,
+    "description": "Egg, whole, raw, fresh"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 12.56,
+    "fat": 9.51,
+    "carbs": 0.72,
+    "kcal": 143,
+    "sugars": 0.37,
+    "fiber": 0,
+    "sodium": 142,
+    "satFat": 3.126
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 unidad grande",
+     "grams": 50,
+     "original": "1 large"
+    },
+    {
+     "label": "1 unidad mediana",
+     "grams": 44,
+     "original": "1 medium"
+    },
+    {
+     "label": "1 unidad chica",
+     "grams": 38,
+     "original": "1 small"
+    }
+   ]
+  },
+  {
+   "key": "fdc:173424",
+   "name": "Huevo duro",
+   "aliases": [
+    "huevo",
+    "huevo duro"
+   ],
+   "category": "Huevos",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 173424,
+    "description": "Egg, whole, cooked, hard-boiled"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 12.58,
+    "fat": 10.61,
+    "carbs": 1.12,
+    "kcal": 155,
+    "sugars": 1.12,
+    "fiber": 0,
+    "sodium": 124,
+    "satFat": 3.267
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 cucharada",
+     "grams": 8.5,
+     "original": "1 tbsp"
+    },
+    {
+     "label": "1 unidad grande",
+     "grams": 50,
+     "original": "1 large"
+    }
+   ]
+  },
+  {
+   "key": "fdc:171956",
+   "name": "Merluza / pescado blanco cocido (equivalente: bacalao)",
+   "aliases": [
+    "merluza",
+    "pescado",
+    "filet de merluza"
+   ],
+   "category": "Pescados",
+   "state": "cocido",
+   "match": "approx",
+   "note": "USDA no tiene merluza; se usa \"Fish, cod, Atlantic, cooked, dry heat\".",
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 171956,
+    "description": "Fish, cod, Atlantic, cooked, dry heat"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 22.83,
+    "fat": 0.86,
+    "carbs": 0,
+    "kcal": 105,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 78,
+    "satFat": 0.168
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "3 onzas",
+     "grams": 85,
+     "original": "3 oz"
+    },
+    {
+     "label": "1 filet",
+     "grams": 180,
+     "original": "1 fillet"
+    }
+   ]
+  },
+  {
+   "key": "fdc:175168",
+   "name": "Salmón rosado de criadero cocido",
+   "aliases": [
+    "salmon",
+    "salmón"
+   ],
+   "category": "Pescados",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 175168,
+    "description": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 22.1,
+    "fat": 12.35,
+    "carbs": 0,
+    "kcal": 206,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 61,
+    "satFat": 2.397
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "3 onzas",
+     "grams": 85,
+     "original": "3 oz"
+    },
+    {
+     "label": "0,5 filets",
+     "grams": 178,
+     "original": "0.5 fillet"
+    }
+   ]
+  },
+  {
+   "key": "fdc:171265",
+   "name": "Leche entera",
+   "aliases": [
+    "leche"
+   ],
+   "category": "Lácteos",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 171265,
+    "description": "Milk, whole, 3.25% milkfat, with added vitamin D"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 3.15,
+    "fat": 3.25,
+    "carbs": 4.8,
+    "kcal": 61,
+    "sugars": 5.05,
+    "fiber": 0,
+    "sodium": 43,
+    "satFat": 1.865
+   },
+   "density": {
+    "gPerMl": 1.0313,
+    "from": "1 cup"
+   },
+   "portions": [
+    {
+     "label": "1 taza",
+     "grams": 244,
+     "original": "1 cup"
+    },
+    {
+     "label": "1 onza líquida",
+     "grams": 30.5,
+     "original": "1 fl oz"
+    },
+    {
+     "label": "1 cucharada",
+     "grams": 15,
+     "original": "1 tbsp"
+    }
+   ]
+  },
+  {
+   "key": "fdc:171267",
+   "name": "Leche parcialmente descremada (2%)",
+   "aliases": [
+    "leche",
+    "leche descremada"
+   ],
+   "category": "Lácteos",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 171267,
+    "description": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 3.3,
+    "fat": 1.98,
+    "carbs": 4.8,
+    "kcal": 50,
+    "sugars": 5.06,
+    "fiber": 0,
+    "sodium": 47,
+    "satFat": 1.257
+   },
+   "density": {
+    "gPerMl": 1.0313,
+    "from": "1 cup"
+   },
+   "portions": [
+    {
+     "label": "1 taza",
+     "grams": 244,
+     "original": "1 cup"
+    },
+    {
+     "label": "1 onza líquida",
+     "grams": 30.5,
+     "original": "1 fl oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:171269",
+   "name": "Leche descremada",
+   "aliases": [
+    "leche",
+    "leche descremada"
+   ],
+   "category": "Lácteos",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 171269,
+    "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 3.37,
+    "fat": 0.08,
+    "carbs": 4.96,
+    "kcal": 34,
+    "sugars": 5.09,
+    "fiber": 0,
+    "sodium": 42,
+    "satFat": 0.056
+   },
+   "density": {
+    "gPerMl": 1.0356,
+    "from": "1 cup"
+   },
+   "portions": [
+    {
+     "label": "1 taza",
+     "grams": 245,
+     "original": "1 cup"
+    },
+    {
+     "label": "1 onza líquida",
+     "grams": 30.6,
+     "original": "1 fl oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:171284",
+   "name": "Yogur natural entero",
+   "aliases": [
+    "yogur",
+    "yogurt"
+   ],
+   "category": "Lácteos",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 171284,
+    "description": "Yogurt, plain, whole milk"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 3.47,
+    "fat": 3.25,
+    "carbs": 4.66,
+    "kcal": 61,
+    "sugars": 4.66,
+    "fiber": 0,
+    "sodium": 46,
+    "satFat": 2.096
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 taza (240 ml)",
+     "grams": 245,
+     "original": "1 cup (8 fl oz)"
+    }
+   ]
+  },
+  {
+   "key": "fdc:171285",
+   "name": "Yogur bebible / frutado descremado",
+   "aliases": [
+    "yogur",
+    "yogurt"
+   ],
+   "category": "Lácteos",
+   "state": "listo",
+   "match": "approx",
+   "note": "Registro USDA \"Yogurt, fruit, low fat\". Las marcas varían: preferí escanear el envase.",
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 171285,
+    "description": "Yogurt, fruit, low fat, 10 grams protein per 8 ounce"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 4.37,
+    "fat": 1.08,
+    "carbs": 19.05,
+    "kcal": 102,
+    "sugars": 19.05,
+    "fiber": 0,
+    "sodium": 58,
+    "satFat": 0.697
+   },
+   "density": {
+    "gPerMl": 1.0356,
+    "from": "1 cup (8 fl oz)"
+   },
+   "portions": [
+    {
+     "label": "1 taza (240 ml)",
+     "grams": 245,
+     "original": "1 cup (8 fl oz)"
+    }
+   ]
+  },
+  {
+   "key": "fdc:173461",
+   "name": "Dulce de leche",
+   "aliases": [
+    "dulce de leche"
+   ],
+   "category": "Lácteos",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 173461,
+    "description": "Dulce de Leche"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 6.84,
+    "fat": 7.35,
+    "carbs": 55.35,
+    "kcal": 315,
+    "sugars": 49.74,
+    "fiber": 0,
+    "sodium": 129,
+    "satFat": 4.534
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 cucharada",
+     "grams": 19,
+     "original": "1 tbsp"
+    }
+   ]
+  },
+  {
+   "key": "fdc:170845",
+   "name": "Queso mozzarella",
+   "aliases": [
+    "queso",
+    "muzzarella",
+    "mozzarella"
+   ],
+   "category": "Lácteos",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 170845,
+    "description": "Cheese, mozzarella, whole milk"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 22.17,
+    "fat": 22.14,
+    "carbs": 2.4,
+    "kcal": 299,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 486,
+    "satFat": 13.9
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 onza",
+     "grams": 28.35,
+     "original": "1 oz"
+    },
+    {
+     "label": "6 rebanadas",
+     "grams": 170,
+     "original": "6 slices"
+    }
+   ]
+  },
+  {
+   "key": "fdc:170850",
+   "name": "Queso provolone",
+   "aliases": [
+    "provoleta",
+    "queso",
+    "provolone"
+   ],
+   "category": "Lácteos",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 170850,
+    "description": "Cheese, provolone"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 25.58,
+    "fat": 26.62,
+    "carbs": 2.14,
+    "kcal": 351,
+    "sugars": 0.56,
+    "fiber": 0,
+    "sodium": 727,
+    "satFat": 17.078
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 onza",
+     "grams": 28.35,
+     "original": "1 oz"
+    },
+    {
+     "label": "1 rebanada",
+     "grams": 28,
+     "original": "1 slice (1 oz)"
+    }
+   ]
+  },
+  {
+   "key": "fdc:171247",
+   "name": "Queso rallado tipo parmesano",
+   "aliases": [
+    "queso rallado",
+    "parmesano"
+   ],
+   "category": "Lácteos",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 171247,
+    "description": "Cheese, parmesan, grated"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 28.42,
+    "fat": 27.84,
+    "carbs": 13.91,
+    "kcal": 420,
+    "sugars": 0.07,
+    "fiber": 0,
+    "sodium": 1804,
+    "satFat": 15.371
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 taza",
+     "grams": 100,
+     "original": "1 cup"
+    },
+    {
+     "label": "1 cucharada",
+     "grams": 5,
+     "original": "1 tbsp"
+    },
+    {
+     "label": "1 onza",
+     "grams": 28.35,
+     "original": "1 oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:170851",
+   "name": "Ricota entera",
+   "aliases": [
+    "ricota",
+    "ricotta"
+   ],
+   "category": "Lácteos",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 170851,
+    "description": "Cheese, ricotta, whole milk"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 7.54,
+    "fat": 10.18,
+    "carbs": 7.27,
+    "kcal": 150,
+    "sugars": 0.27,
+    "fiber": 0,
+    "sodium": 110,
+    "satFat": 6.42
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "0,5 tazas",
+     "grams": 124,
+     "original": "0.5 cup"
+    },
+    {
+     "label": "1 taza",
+     "grams": 246,
+     "original": "1 cup"
+    }
+   ]
+  },
+  {
+   "key": "fdc:173418",
+   "name": "Queso crema",
+   "aliases": [
+    "queso crema",
+    "queso untable"
+   ],
+   "category": "Lácteos",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 173418,
+    "description": "Cheese, cream"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 6.15,
+    "fat": 34.44,
+    "carbs": 5.52,
+    "kcal": 350,
+    "sugars": 3.76,
+    "fiber": 0,
+    "sodium": 314,
+    "satFat": 20.213
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 cucharada",
+     "grams": 14.5,
+     "original": "1 tbsp"
+    },
+    {
+     "label": "1 taza",
+     "grams": 232,
+     "original": "1 cup"
+    },
+    {
+     "label": "1 onza",
+     "grams": 28.35,
+     "original": "1 oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:173410",
+   "name": "Manteca",
+   "aliases": [
+    "manteca",
+    "mantequilla"
+   ],
+   "category": "Grasas",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 173410,
+    "description": "Butter, salted"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.85,
+    "fat": 81.11,
+    "carbs": 0.06,
+    "kcal": 717,
+    "sugars": 0.06,
+    "fiber": 0,
+    "sodium": 643,
+    "satFat": 51.368
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 cucharada",
+     "grams": 14.2,
+     "original": "1 tbsp"
+    },
+    {
+     "label": "1 taza",
+     "grams": 227,
+     "original": "1 cup"
+    },
+    {
+     "label": "1 barra",
+     "grams": 113,
+     "original": "1 stick"
+    }
+   ]
+  },
+  {
+   "key": "fdc:173944",
+   "name": "Banana",
+   "aliases": [
+    "banana",
+    "platano"
+   ],
+   "category": "Frutas",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 173944,
+    "description": "Bananas, raw"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 1.09,
+    "fat": 0.33,
+    "carbs": 22.84,
+    "kcal": 89,
+    "sugars": 12.23,
+    "fiber": 2.6,
+    "sodium": 1,
+    "satFat": 0.112
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 unidad chica",
+     "grams": 101,
+     "original": "1 small (6\" to 6-7/8\" long)"
+    },
+    {
+     "label": "1 unidad mediana",
+     "grams": 118,
+     "original": "1 medium (7\" to 7-7/8\" long)"
+    },
+    {
+     "label": "1 unidad grande",
+     "grams": 136,
+     "original": "1 large (8\" to 8-7/8\" long)"
+    },
+    {
+     "label": "1 porción de etiqueta (EE. UU.)",
+     "grams": 126,
+     "original": "1 NLEA serving"
+    }
+   ]
+  },
+  {
+   "key": "fdc:171688",
+   "name": "Manzana con cáscara",
+   "aliases": [
+    "manzana"
+   ],
+   "category": "Frutas",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 171688,
+    "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.26,
+    "fat": 0.17,
+    "carbs": 13.81,
+    "kcal": 52,
+    "sugars": 10.39,
+    "fiber": 2.4,
+    "sodium": 1,
+    "satFat": 0.028
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 unidad grande",
+     "grams": 223,
+     "original": "1 large (3-1/4\" dia)"
+    },
+    {
+     "label": "1 unidad mediana",
+     "grams": 182,
+     "original": "1 medium (3\" dia)"
+    },
+    {
+     "label": "1 unidad chica",
+     "grams": 149,
+     "original": "1 small (2-3/4\" dia)"
+    },
+    {
+     "label": "1 porción de etiqueta (EE. UU.)",
+     "grams": 242,
+     "original": "1 NLEA serving"
+    }
+   ]
+  },
+  {
+   "key": "fdc:169097",
+   "name": "Naranja",
+   "aliases": [
+    "naranja"
+   ],
+   "category": "Frutas",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 169097,
+    "description": "Oranges, raw, all commercial varieties"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.94,
+    "fat": 0.12,
+    "carbs": 11.75,
+    "kcal": 47,
+    "sugars": 9.35,
+    "fiber": 2.4,
+    "sodium": 0,
+    "satFat": 0.015
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 unidad grande",
+     "grams": 184,
+     "original": "1 large (3-1/16\" dia)"
+    },
+    {
+     "label": "1 unidad chica",
+     "grams": 96,
+     "original": "1 small (2-3/8\" dia)"
+    },
+    {
+     "label": "1 fruta",
+     "grams": 131,
+     "original": "1 fruit (2-5/8\" dia)"
+    }
+   ]
+  },
+  {
+   "key": "fdc:169105",
+   "name": "Mandarina",
+   "aliases": [
+    "mandarina"
+   ],
+   "category": "Frutas",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 169105,
+    "description": "Tangerines, (mandarin oranges), raw"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.81,
+    "fat": 0.31,
+    "carbs": 13.34,
+    "kcal": 53,
+    "sugars": 10.58,
+    "fiber": 1.8,
+    "sodium": 2,
+    "satFat": 0.039
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 unidad chica",
+     "grams": 76,
+     "original": "1 small (2-1/4\" dia)"
+    },
+    {
+     "label": "1 unidad mediana",
+     "grams": 88,
+     "original": "1 medium (2-1/2\" dia)"
+    },
+    {
+     "label": "1 unidad grande",
+     "grams": 120,
+     "original": "1 large (2-3/4\" dia)"
+    },
+    {
+     "label": "1 porción de etiqueta (EE. UU.)",
+     "grams": 109,
+     "original": "1 NLEA serving"
+    }
+   ]
+  },
+  {
+   "key": "fdc:169118",
+   "name": "Pera",
+   "aliases": [
+    "pera"
+   ],
+   "category": "Frutas",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 169118,
+    "description": "Pears, raw"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.36,
+    "fat": 0.14,
+    "carbs": 15.23,
+    "kcal": 57,
+    "sugars": 9.75,
+    "fiber": 3.1,
+    "sodium": 1,
+    "satFat": 0.022
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 unidad chica",
+     "grams": 148,
+     "original": "1 small"
+    },
+    {
+     "label": "1 unidad mediana",
+     "grams": 178,
+     "original": "1 medium"
+    },
+    {
+     "label": "1 unidad grande",
+     "grams": 230,
+     "original": "1 large"
+    },
+    {
+     "label": "1 porción de etiqueta (EE. UU.)",
+     "grams": 166,
+     "original": "1 NLEA serving"
+    }
+   ]
+  },
+  {
+   "key": "fdc:169928",
+   "name": "Durazno",
+   "aliases": [
+    "durazno",
+    "melocoton"
+   ],
+   "category": "Frutas",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 169928,
+    "description": "Peaches, yellow, raw"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.91,
+    "fat": 0.25,
+    "carbs": 9.54,
+    "kcal": 39,
+    "sugars": 8.39,
+    "fiber": 1.5,
+    "sodium": 0,
+    "satFat": 0.019
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 unidad chica",
+     "grams": 130,
+     "original": "1 small (2-1/2\" dia)"
+    },
+    {
+     "label": "1 unidad mediana",
+     "grams": 150,
+     "original": "1 medium (2-2/3\" dia)"
+    },
+    {
+     "label": "1 unidad grande",
+     "grams": 175,
+     "original": "1 large (2-3/4\" dia)"
+    },
+    {
+     "label": "1 porción de etiqueta (EE. UU.)",
+     "grams": 147,
+     "original": "1 NLEA serving"
+    }
+   ]
+  },
+  {
+   "key": "fdc:174683",
+   "name": "Uvas",
+   "aliases": [
+    "uva",
+    "uvas"
+   ],
+   "category": "Frutas",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 174683,
+    "description": "Grapes, red or green (European type, such as Thompson seedless), raw"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.72,
+    "fat": 0.16,
+    "carbs": 18.1,
+    "kcal": 69,
+    "sugars": 15.48,
+    "fiber": 0.9,
+    "sodium": 2,
+    "satFat": 0.054
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 taza",
+     "grams": 151,
+     "original": "1 cup"
+    },
+    {
+     "label": "1 porción de etiqueta (EE. UU.)",
+     "grams": 126,
+     "original": "1 NLEA serving"
+    }
+   ]
+  },
+  {
+   "key": "fdc:167762",
+   "name": "Frutillas",
+   "aliases": [
+    "frutilla",
+    "frutillas",
+    "fresa"
+   ],
+   "category": "Frutas",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 167762,
+    "description": "Strawberries, raw"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.67,
+    "fat": 0.3,
+    "carbs": 7.68,
+    "kcal": 32,
+    "sugars": 4.89,
+    "fiber": 2,
+    "sodium": 1,
+    "satFat": 0.015
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 unidad grande",
+     "grams": 18,
+     "original": "1 large (1-3/8\" dia)"
+    },
+    {
+     "label": "1 unidad mediana",
+     "grams": 12,
+     "original": "1 medium (1-1/4\" dia)"
+    },
+    {
+     "label": "1 unidad chica",
+     "grams": 7,
+     "original": "1 small (1\" dia)"
+    },
+    {
+     "label": "1 porción de etiqueta (EE. UU.)",
+     "grams": 147,
+     "original": "1 NLEA serving"
+    }
+   ]
+  },
+  {
+   "key": "fdc:171706",
+   "name": "Palta",
+   "aliases": [
+    "palta",
+    "aguacate"
+   ],
+   "category": "Frutas",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 171706,
+    "description": "Avocados, raw, California"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 1.96,
+    "fat": 15.41,
+    "carbs": 8.64,
+    "kcal": 167,
+    "sugars": 0.3,
+    "fiber": 6.8,
+    "sodium": 8,
+    "satFat": 2.126
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 porción de etiqueta (EE. UU.)",
+     "grams": 50,
+     "original": "1 NLEA serving"
+    }
+   ]
+  },
+  {
+   "key": "fdc:168163",
+   "name": "Membrillo (fruta cruda)",
+   "aliases": [
+    "membrillo"
+   ],
+   "category": "Frutas",
+   "state": "crudo",
+   "match": "exact",
+   "note": "Es la fruta cruda, no el dulce de membrillo.",
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 168163,
+    "description": "Quinces, raw"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.4,
+    "fat": 0.1,
+    "carbs": 15.3,
+    "kcal": 57,
+    "sugars": null,
+    "fiber": 1.9,
+    "sodium": 4,
+    "satFat": 0.01
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:170457",
+   "name": "Tomate",
+   "aliases": [
+    "tomate"
+   ],
+   "category": "Verduras",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 170457,
+    "description": "Tomatoes, red, ripe, raw, year round average"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.88,
+    "fat": 0.2,
+    "carbs": 3.89,
+    "kcal": 18,
+    "sugars": 2.63,
+    "fiber": 1.2,
+    "sodium": 5,
+    "satFat": 0.028
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:169249",
+   "name": "Lechuga",
+   "aliases": [
+    "lechuga",
+    "ensalada"
+   ],
+   "category": "Verduras",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 169249,
+    "description": "Lettuce, green leaf, raw"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 1.36,
+    "fat": 0.15,
+    "carbs": 2.87,
+    "kcal": 15,
+    "sugars": 0.78,
+    "fiber": 1.3,
+    "sodium": 28,
+    "satFat": 0.02
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:170393",
+   "name": "Zanahoria",
+   "aliases": [
+    "zanahoria"
+   ],
+   "category": "Verduras",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 170393,
+    "description": "Carrots, raw"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.93,
+    "fat": 0.24,
+    "carbs": 9.58,
+    "kcal": 41,
+    "sugars": 4.74,
+    "fiber": 2.8,
+    "sodium": 69,
+    "satFat": 0.032
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 unidad grande",
+     "grams": 72,
+     "original": "1 large (7-1/4\" to 8-/1/2\" long)"
+    },
+    {
+     "label": "1 unidad mediana",
+     "grams": 61,
+     "original": "1 medium"
+    },
+    {
+     "label": "1 unidad chica",
+     "grams": 50,
+     "original": "1 small (5-1/2\" long)"
+    },
+    {
+     "label": "1 rebanada",
+     "grams": 3,
+     "original": "1 slice"
+    }
+   ]
+  },
+  {
+   "key": "fdc:170000",
+   "name": "Cebolla",
+   "aliases": [
+    "cebolla"
+   ],
+   "category": "Verduras",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 170000,
+    "description": "Onions, raw"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 1.1,
+    "fat": 0.1,
+    "carbs": 9.34,
+    "kcal": 40,
+    "sugars": 4.24,
+    "fiber": 1.7,
+    "sodium": 4,
+    "satFat": 0.042
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 unidad grande",
+     "grams": 150,
+     "original": "1 large"
+    },
+    {
+     "label": "1 unidad mediana",
+     "grams": 110,
+     "original": "1 medium (2-1/2\" dia)"
+    },
+    {
+     "label": "1 unidad chica",
+     "grams": 70,
+     "original": "1 small"
+    }
+   ]
+  },
+  {
+   "key": "fdc:168462",
+   "name": "Espinaca",
+   "aliases": [
+    "espinaca"
+   ],
+   "category": "Verduras",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 168462,
+    "description": "Spinach, raw"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 2.86,
+    "fat": 0.39,
+    "carbs": 3.63,
+    "kcal": 23,
+    "sugars": 0.42,
+    "fiber": 2.2,
+    "sodium": 79,
+    "satFat": 0.063
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 taza",
+     "grams": 30,
+     "original": "1 cup"
+    }
+   ]
+  },
+  {
+   "key": "fdc:170026",
+   "name": "Papa cruda con piel",
+   "aliases": [
+    "papa",
+    "papas",
+    "patata"
+   ],
+   "category": "Verduras",
+   "state": "crudo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 170026,
+    "description": "Potatoes, flesh and skin, raw"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 2.05,
+    "fat": 0.09,
+    "carbs": 17.49,
+    "kcal": 77,
+    "sugars": 0.82,
+    "fiber": 2.1,
+    "sodium": 6,
+    "satFat": 0.025
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:170440",
+   "name": "Papa hervida sin piel",
+   "aliases": [
+    "papa",
+    "papas",
+    "pure"
+   ],
+   "category": "Verduras",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 170440,
+    "description": "Potatoes, boiled, cooked without skin, flesh, without salt"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 1.71,
+    "fat": 0.1,
+    "carbs": 20.01,
+    "kcal": 86,
+    "sugars": 0.89,
+    "fiber": 1.8,
+    "sodium": 5,
+    "satFat": 0.026
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "0,5 tazas",
+     "grams": 78,
+     "original": "0.5 cup"
+    },
+    {
+     "label": "1 unidad grande",
+     "grams": 300,
+     "original": "1 large (3\" to 4-1/4\" dia.)"
+    },
+    {
+     "label": "1 unidad mediana",
+     "grams": 167,
+     "original": "1 medium (2-1/4\" to 3-1/4\" dia.)"
+    },
+    {
+     "label": "1 unidad chica",
+     "grams": 125,
+     "original": "1 small (1-3/4\" to 2-1/2\" dia.)"
+    }
+   ]
+  },
+  {
+   "key": "fdc:169264",
+   "name": "Papas fritas (congeladas, al horno)",
+   "aliases": [
+    "papas fritas"
+   ],
+   "category": "Verduras",
+   "state": "cocido",
+   "match": "approx",
+   "note": "Registro USDA de papas congeladas horneadas; las papas fritas en aceite tienen más grasa.",
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 169264,
+    "description": "Potatoes, french fried, all types, salt added in processing, frozen, home-prepared, oven heated"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 2.75,
+    "fat": 5.48,
+    "carbs": 25.55,
+    "kcal": 158,
+    "sugars": 0.37,
+    "fiber": 2,
+    "sodium": 324,
+    "satFat": 0.848
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:169296",
+   "name": "Calabaza (anco) al horno",
+   "aliases": [
+    "calabaza",
+    "zapallo",
+    "anco"
+   ],
+   "category": "Verduras",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 169296,
+    "description": "Squash, winter, butternut, cooked, baked, without salt"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.9,
+    "fat": 0.09,
+    "carbs": 10.49,
+    "kcal": 40,
+    "sugars": 1.97,
+    "fiber": 3.2,
+    "sodium": 4,
+    "satFat": 0.019
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:168449",
+   "name": "Zapallo hervido",
+   "aliases": [
+    "zapallo",
+    "calabaza"
+   ],
+   "category": "Verduras",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 168449,
+    "description": "Pumpkin, cooked, boiled, drained, without salt"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.72,
+    "fat": 0.07,
+    "carbs": 4.9,
+    "kcal": 20,
+    "sugars": 2.08,
+    "fiber": 1.1,
+    "sodium": 1,
+    "satFat": 0.037
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:168464",
+   "name": "Zapallito / zucchini crudo",
+   "aliases": [
+    "zapallito",
+    "zucchini"
+   ],
+   "category": "Verduras",
+   "state": "crudo",
+   "match": "approx",
+   "note": "Registro USDA \"Squash, summer, crookneck and straightneck, raw\".",
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 168464,
+    "description": "Squash, summer, crookneck and straightneck, raw"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 1.01,
+    "fat": 0.27,
+    "carbs": 3.88,
+    "kcal": 19,
+    "sugars": 2.88,
+    "fiber": 1,
+    "sodium": 2,
+    "satFat": 0.093
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:169999",
+   "name": "Choclo amarillo hervido",
+   "aliases": [
+    "choclo",
+    "maiz"
+   ],
+   "category": "Verduras",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 169999,
+    "description": "Corn, sweet, yellow, cooked, boiled, drained, without salt"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 3.41,
+    "fat": 1.5,
+    "carbs": 20.98,
+    "kcal": 96,
+    "sugars": 4.54,
+    "fiber": 2.4,
+    "sodium": 1,
+    "satFat": 0.197
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:172421",
+   "name": "Lentejas cocidas",
+   "aliases": [
+    "lentejas",
+    "guiso de lentejas"
+   ],
+   "category": "Legumbres",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 172421,
+    "description": "Lentils, mature seeds, cooked, boiled, without salt"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 9.02,
+    "fat": 0.38,
+    "carbs": 20.13,
+    "kcal": 116,
+    "sugars": 1.8,
+    "fiber": 7.9,
+    "sodium": 2,
+    "satFat": 0.053
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 taza",
+     "grams": 198,
+     "original": "1 cup"
+    },
+    {
+     "label": "1 cucharada",
+     "grams": 12.3,
+     "original": "1 tbsp"
+    }
+   ]
+  },
+  {
+   "key": "fdc:173757",
+   "name": "Garbanzos cocidos",
+   "aliases": [
+    "garbanzos"
+   ],
+   "category": "Legumbres",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 173757,
+    "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 8.86,
+    "fat": 2.59,
+    "carbs": 27.42,
+    "kcal": 164,
+    "sugars": 4.8,
+    "fiber": 7.6,
+    "sodium": 7,
+    "satFat": 0.269
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 taza",
+     "grams": 164,
+     "original": "1 cup"
+    }
+   ]
+  },
+  {
+   "key": "fdc:173735",
+   "name": "Porotos negros cocidos",
+   "aliases": [
+    "porotos"
+   ],
+   "category": "Legumbres",
+   "state": "cocido",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 173735,
+    "description": "Beans, black, mature seeds, cooked, boiled, without salt"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 8.86,
+    "fat": 0.54,
+    "carbs": 23.71,
+    "kcal": 132,
+    "sugars": 0.32,
+    "fiber": 8.7,
+    "sodium": 1,
+    "satFat": 0.139
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 taza",
+     "grams": 172,
+     "original": "1 cup"
+    }
+   ]
+  },
+  {
+   "key": "fdc:171413",
+   "name": "Aceite de oliva",
+   "aliases": [
+    "aceite",
+    "oliva"
+   ],
+   "category": "Grasas",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 171413,
+    "description": "Oil, olive, salad or cooking"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0,
+    "fat": 100,
+    "carbs": 0,
+    "kcal": 884,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 2,
+    "satFat": 13.808
+   },
+   "density": {
+    "gPerMl": 0.913,
+    "from": "1 cup"
+   },
+   "portions": [
+    {
+     "label": "1 taza",
+     "grams": 216,
+     "original": "1 cup"
+    },
+    {
+     "label": "1 cucharadita",
+     "grams": 4.5,
+     "original": "1 tsp"
+    }
+   ]
+  },
+  {
+   "key": "fdc:172338",
+   "name": "Aceite de girasol alto oleico",
+   "aliases": [
+    "aceite",
+    "girasol"
+   ],
+   "category": "Grasas",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 172338,
+    "description": "Oil, sunflower, high oleic (70% and over)"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0,
+    "fat": 100,
+    "carbs": 0,
+    "kcal": 884,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 0,
+    "satFat": 9.859
+   },
+   "density": {
+    "gPerMl": 0.9468,
+    "from": "1 tbsp"
+   },
+   "portions": [
+    {
+     "label": "1 cucharada",
+     "grams": 14,
+     "original": "1 tbsp"
+    },
+    {
+     "label": "1 taza",
+     "grams": 218,
+     "original": "1 cup"
+    },
+    {
+     "label": "1 cucharadita",
+     "grams": 4.5,
+     "original": "1 tsp"
+    }
+   ]
+  },
+  {
+   "key": "fdc:171009",
+   "name": "Mayonesa",
+   "aliases": [
+    "mayonesa"
+   ],
+   "category": "Grasas",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 171009,
+    "description": "Salad dressing, mayonnaise, regular"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.96,
+    "fat": 74.85,
+    "carbs": 0.57,
+    "kcal": 680,
+    "sugars": 0.57,
+    "fiber": 0,
+    "sodium": 635,
+    "satFat": 11.703
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 cucharada",
+     "grams": 13.8,
+     "original": "1 tbsp"
+    },
+    {
+     "label": "1 taza",
+     "grams": 220,
+     "original": "1 cup"
+    }
+   ]
+  },
+  {
+   "key": "fdc:169655",
+   "name": "Azúcar",
+   "aliases": [
+    "azucar"
+   ],
+   "category": "Dulces",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 169655,
+    "description": "Sugars, granulated"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0,
+    "fat": 0,
+    "carbs": 99.98,
+    "kcal": 387,
+    "sugars": 99.8,
+    "fiber": 0,
+    "sodium": 1,
+    "satFat": 0
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 cucharadita",
+     "grams": 4.2,
+     "original": "1 tsp"
+    },
+    {
+     "label": "1 taza",
+     "grams": 200,
+     "original": "1 cup"
+    }
+   ]
+  },
+  {
+   "key": "fdc:169640",
+   "name": "Miel",
+   "aliases": [
+    "miel"
+   ],
+   "category": "Dulces",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 169640,
+    "description": "Honey"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.3,
+    "fat": 0,
+    "carbs": 82.4,
+    "kcal": 304,
+    "sugars": 82.12,
+    "fiber": 0.2,
+    "sodium": 4,
+    "satFat": 0
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 taza",
+     "grams": 339,
+     "original": "1 cup"
+    },
+    {
+     "label": "1 cucharada",
+     "grams": 21,
+     "original": "1 tbsp"
+    }
+   ]
+  },
+  {
+   "key": "fdc:169641",
+   "name": "Mermelada",
+   "aliases": [
+    "mermelada",
+    "dulce"
+   ],
+   "category": "Dulces",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 169641,
+    "description": "Jams and preserves"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.37,
+    "fat": 0.07,
+    "carbs": 68.86,
+    "kcal": 278,
+    "sugars": 48.5,
+    "fiber": 1.1,
+    "sodium": 32,
+    "satFat": 0.01
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 cucharada",
+     "grams": 20,
+     "original": "1 tbsp"
+    }
+   ]
+  },
+  {
+   "key": "fdc:2707963",
+   "name": "Galletitas rellenas tipo sándwich",
+   "aliases": [
+    "galletitas",
+    "alfajor",
+    "galletitas rellenas"
+   ],
+   "category": "Dulces",
+   "state": "listo",
+   "match": "approx",
+   "note": "USDA no tiene alfajores; registro \"Cookie, sandwich-type\". Escaneá el envase para datos exactos.",
+   "source": {
+    "db": "usda",
+    "dataset": "FNDDS (2024-10-31)",
+    "fdcId": 2707963,
+    "description": "Cookie, sandwich-type, not chocolate or vanilla"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 4.5,
+    "fat": 20,
+    "carbs": 72.1,
+    "kcal": 483,
+    "sugars": 39.3,
+    "fiber": 1.5,
+    "sodium": 388,
+    "satFat": 2.979
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 unidad",
+     "grams": 14,
+     "original": "1 sandwich"
+    }
+   ]
+  },
+  {
+   "key": "fdc:172470",
+   "name": "Pasta de maní",
+   "aliases": [
+    "mani",
+    "mantequilla de mani"
+   ],
+   "category": "Frutos secos",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 172470,
+    "description": "Peanut butter, smooth style, without salt"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 22.21,
+    "fat": 51.36,
+    "carbs": 22.31,
+    "kcal": 598,
+    "sugars": 10.49,
+    "fiber": 5,
+    "sodium": 17,
+    "satFat": 10.325
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "2 cucharadas",
+     "grams": 32,
+     "original": "2 tbsp"
+    },
+    {
+     "label": "1 taza",
+     "grams": 258,
+     "original": "1 cup"
+    }
+   ]
+  },
+  {
+   "key": "fdc:173806",
+   "name": "Maní tostado sin sal",
+   "aliases": [
+    "mani"
+   ],
+   "category": "Frutos secos",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 173806,
+    "description": "Peanuts, all types, dry-roasted, without salt"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 24.35,
+    "fat": 49.66,
+    "carbs": 21.26,
+    "kcal": 587,
+    "sugars": 4.9,
+    "fiber": 8.4,
+    "sodium": 6,
+    "satFat": 7.723
+   },
+   "density": null,
+   "portions": [
+    {
+     "label": "1 taza",
+     "grams": 146,
+     "original": "1 cup"
+    },
+    {
+     "label": "1 onza",
+     "grams": 28.35,
+     "original": "1 oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:170567",
+   "name": "Almendras",
+   "aliases": [
+    "almendra",
+    "almendras"
+   ],
+   "category": "Frutos secos",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 170567,
+    "description": "Nuts, almonds"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 21.15,
+    "fat": 49.93,
+    "carbs": 21.55,
+    "kcal": 579,
+    "sugars": 4.35,
+    "fiber": 12.5,
+    "sodium": 1,
+    "satFat": 3.802
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:170187",
+   "name": "Nueces",
+   "aliases": [
+    "nuez",
+    "nueces"
+   ],
+   "category": "Frutos secos",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 170187,
+    "description": "Nuts, walnuts, english"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 15.23,
+    "fat": 65.21,
+    "carbs": 13.71,
+    "kcal": 654,
+    "sugars": 2.61,
+    "fiber": 6.7,
+    "sodium": 2,
+    "satFat": 6.126
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:2708616",
+   "name": "Pizza de muzzarella (de pizzería)",
+   "aliases": [
+    "pizza",
+    "muzza"
+   ],
+   "category": "Comidas",
+   "state": "cocido",
+   "match": "approx",
+   "note": "Registro USDA FNDDS \"Pizza, cheese, from restaurant, medium crust\". La pizza argentina suele llevar más queso.",
+   "source": {
+    "db": "usda",
+    "dataset": "FNDDS (2024-10-31)",
+    "fdcId": 2708616,
+    "description": "Pizza, cheese, from restaurant or fast food, medium crust"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 11.39,
+    "fat": 9.69,
+    "carbs": 33.33,
+    "kcal": 266,
+    "sugars": 3.58,
+    "fiber": 2.3,
+    "sodium": 540,
+    "satFat": 4.465
+   },
+   "density": null,
+   "portions": []
+  },
+  {
+   "key": "fdc:2710502",
+   "name": "Mate cebado (yerba, sin azúcar)",
+   "aliases": [
+    "mate",
+    "yerba",
+    "yerba mate"
+   ],
+   "category": "Bebidas",
+   "state": "listo",
+   "match": "approx",
+   "note": "USDA no tiene yerba mate; se usa \"Tea, hot, herbal\". El aporte energético del mate amargo es muy bajo, pero el valor es aproximado.",
+   "source": {
+    "db": "usda",
+    "dataset": "FNDDS (2024-10-31)",
+    "fdcId": 2710502,
+    "description": "Tea, hot, herbal"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0,
+    "fat": 0,
+    "carbs": 0.2,
+    "kcal": 1,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 1,
+    "satFat": 0.002
+   },
+   "density": {
+    "gPerMl": 1.0144,
+    "from": "1 fl oz"
+   },
+   "portions": [
+    {
+     "label": "1 onza líquida",
+     "grams": 30,
+     "original": "1 fl oz"
+    },
+    {
+     "label": "1 unidad mediana",
+     "grams": 480,
+     "original": "1 medium"
+    },
+    {
+     "label": "1 unidad chica",
+     "grams": 360,
+     "original": "1 small"
+    },
+    {
+     "label": "1 taza",
+     "grams": 240,
+     "original": "1 cup"
+    },
+    {
+     "label": "1 unidad grande",
+     "grams": 600,
+     "original": "1 large"
+    }
+   ]
+  },
+  {
+   "key": "fdc:2710375",
+   "name": "Café de filtro",
+   "aliases": [
+    "cafe",
+    "café"
+   ],
+   "category": "Bebidas",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "FNDDS (2024-10-31)",
+    "fdcId": 2710375,
+    "description": "Coffee, brewed"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.12,
+    "fat": 0.02,
+    "carbs": 0,
+    "kcal": 1,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 2,
+    "satFat": 0.002
+   },
+   "density": {
+    "gPerMl": 1.0144,
+    "from": "1 fl oz"
+   },
+   "portions": [
+    {
+     "label": "1 onza líquida",
+     "grams": 30,
+     "original": "1 fl oz"
+    },
+    {
+     "label": "1 unidad grande",
+     "grams": 600,
+     "original": "1 large"
+    },
+    {
+     "label": "1 taza (240 ml)",
+     "grams": 240,
+     "original": "1 cup (8 fl oz)"
+    },
+    {
+     "label": "1 unidad mediana",
+     "grams": 480,
+     "original": "1 medium"
+    },
+    {
+     "label": "1 unidad chica",
+     "grams": 360,
+     "original": "1 small"
+    }
+   ]
+  },
+  {
+   "key": "fdc:2710384",
+   "name": "Café con leche",
+   "aliases": [
+    "cafe con leche"
+   ],
+   "category": "Bebidas",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "FNDDS (2024-10-31)",
+    "fdcId": 2710384,
+    "description": "Coffee, cafe con leche"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 1.67,
+    "fat": 1.13,
+    "carbs": 5.63,
+    "kcal": 40,
+    "sugars": 4.83,
+    "fiber": 0,
+    "sodium": 26,
+    "satFat": 0.649
+   },
+   "density": {
+    "gPerMl": 1.0482,
+    "from": "1 cup (8 fl oz)"
+   },
+   "portions": [
+    {
+     "label": "1 taza (240 ml)",
+     "grams": 248,
+     "original": "1 cup (8 fl oz)"
+    },
+    {
+     "label": "1 onza líquida",
+     "grams": 31,
+     "original": "1 fl oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:2710488",
+   "name": "Té negro",
+   "aliases": [
+    "te",
+    "té"
+   ],
+   "category": "Bebidas",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "FNDDS (2024-10-31)",
+    "fdcId": 2710488,
+    "description": "Tea, hot, leaf, black"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0,
+    "fat": 0,
+    "carbs": 0.3,
+    "kcal": 1,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 3,
+    "satFat": 0.002
+   },
+   "density": {
+    "gPerMl": 1.0144,
+    "from": "1 fl oz"
+   },
+   "portions": [
+    {
+     "label": "1 unidad chica",
+     "grams": 360,
+     "original": "1 small"
+    },
+    {
+     "label": "1 onza líquida",
+     "grams": 30,
+     "original": "1 fl oz"
+    },
+    {
+     "label": "1 unidad grande",
+     "grams": 600,
+     "original": "1 large"
+    },
+    {
+     "label": "1 unidad mediana",
+     "grams": 480,
+     "original": "1 medium"
+    },
+    {
+     "label": "1 taza",
+     "grams": 240,
+     "original": "1 cup"
+    }
+   ]
+  },
+  {
+   "key": "fdc:169098",
+   "name": "Jugo de naranja exprimido",
+   "aliases": [
+    "jugo",
+    "jugo de naranja"
+   ],
+   "category": "Bebidas",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 169098,
+    "description": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.7,
+    "fat": 0.2,
+    "carbs": 10.4,
+    "kcal": 45,
+    "sugars": 8.4,
+    "fiber": 0.2,
+    "sodium": 1,
+    "satFat": 0.024
+   },
+   "density": {
+    "gPerMl": 1.0482,
+    "from": "1 cup"
+   },
+   "portions": [
+    {
+     "label": "1 taza",
+     "grams": 248,
+     "original": "1 cup"
+    },
+    {
+     "label": "1 onza líquida",
+     "grams": 31,
+     "original": "1 fl oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:174852",
+   "name": "Gaseosa cola común",
+   "aliases": [
+    "gaseosa",
+    "cola"
+   ],
+   "category": "Bebidas",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 174852,
+    "description": "Beverages, carbonated, cola, regular"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0,
+    "fat": 0.25,
+    "carbs": 10.36,
+    "kcal": 42,
+    "sugars": 9.94,
+    "fiber": 0,
+    "sodium": 3,
+    "satFat": 0
+   },
+   "density": {
+    "gPerMl": 1.0381,
+    "from": "1 fl oz"
+   },
+   "portions": [
+    {
+     "label": "1 onza líquida",
+     "grams": 30.7,
+     "original": "1 fl oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:173190",
+   "name": "Vino tinto",
+   "aliases": [
+    "vino"
+   ],
+   "category": "Bebidas",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 173190,
+    "description": "Alcoholic beverage, wine, table, red"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.07,
+    "fat": 0,
+    "carbs": 2.61,
+    "kcal": 85,
+    "sugars": 0.62,
+    "fiber": 0,
+    "sodium": 4,
+    "satFat": 0
+   },
+   "density": {
+    "gPerMl": 0.9941,
+    "from": "1 fl oz"
+   },
+   "portions": [
+    {
+     "label": "1 onza líquida",
+     "grams": 29.4,
+     "original": "1 fl oz"
+    }
+   ]
+  },
+  {
+   "key": "fdc:168746",
+   "name": "Cerveza común",
+   "aliases": [
+    "cerveza",
+    "birra"
+   ],
+   "category": "Bebidas",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 168746,
+    "description": "Alcoholic beverage, beer, regular, all"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0.46,
+    "fat": 0,
+    "carbs": 3.55,
+    "kcal": 43,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 4,
+    "satFat": 0
+   },
+   "density": {
+    "gPerMl": 1.0043,
+    "from": "1 fl oz"
+   },
+   "portions": [
+    {
+     "label": "1 onza líquida",
+     "grams": 29.7,
+     "original": "1 fl oz"
+    },
+    {
+     "label": "1 lata",
+     "grams": 356,
+     "original": "1 can"
+    }
+   ]
+  },
+  {
+   "key": "fdc:173647",
+   "name": "Agua",
+   "aliases": [
+    "agua"
+   ],
+   "category": "Bebidas",
+   "state": "listo",
+   "match": "exact",
+   "note": null,
+   "source": {
+    "db": "usda",
+    "dataset": "SR Legacy (2018-04)",
+    "fdcId": 173647,
+    "description": "Beverages, water, tap, drinking"
+   },
+   "basis": "g",
+   "per100": {
+    "protein": 0,
+    "fat": 0,
+    "carbs": 0,
+    "kcal": 0,
+    "sugars": 0,
+    "fiber": 0,
+    "sodium": 4,
+    "satFat": 0
+   },
+   "density": {
+    "gPerMl": 1.0009,
+    "from": "1 fl oz"
+   },
+   "portions": [
+    {
+     "label": "1 onza líquida",
+     "grams": 29.6,
+     "original": "1 fl oz"
+    }
+   ]
+  }
+ ]
+}

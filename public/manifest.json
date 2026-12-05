@@ -1,0 +1,24 @@
+{
+  "id": "/nutrica/",
+  "name": "NUTRICA — Medí tu salud",
+  "short_name": "NUTRICA",
+  "description": "Registro de alimentación con datos nutricionales reales, por gramo y con fuente.",
+  "lang": "es-AR",
+  "dir": "ltr",
+  "start_url": "/nutrica/",
+  "scope": "/nutrica/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#123C2C",
+  "theme_color": "#123C2C",
+  "categories": ["health", "food", "lifestyle"],
+  "icons": [
+    { "src": "/nutrica/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/nutrica/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/nutrica/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Agregar alimento", "url": "/nutrica/agregar", "icons": [{ "src": "/nutrica/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Escanear código", "url": "/nutrica/escanear", "icons": [{ "src": "/nutrica/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

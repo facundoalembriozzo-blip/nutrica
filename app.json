@@ -1,0 +1,97 @@
+{
+  "expo": {
+    "name": "NUTRICA",
+    "slug": "nutrica",
+    "version": "1.0.0",
+    "description": "NUTRICA — Medí tu salud. Registro nutricional con datos reales de Open Food Facts y USDA.",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "nutrica",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F7F5EF",
+    "primaryColor": "#123C2C",
+    "ios": {
+      "bundleIdentifier": "ar.nutrica.app",
+      "buildNumber": "1",
+      "supportsTablet": false,
+      "icon": "./assets/images/icon.png",
+      "infoPlist": {
+        "NSCameraUsageDescription": "NUTRICA usa la cámara para leer códigos de barras de productos y, si querés, sacar fotos de tus platos.",
+        "NSPhotoLibraryUsageDescription": "NUTRICA accede a tus fotos solo si elegís una imagen para un alimento o un plato.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "ar.nutrica.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#123C2C",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "permissions": ["android.permission.CAMERA", "android.permission.POST_NOTIFICATIONS", "android.permission.RECEIVE_BOOT_COMPLETED", "android.permission.VIBRATE"],
+      "blockedPermissions": ["android.permission.RECORD_AUDIO", "android.permission.READ_MEDIA_AUDIO"],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "name": "NUTRICA",
+      "shortName": "NUTRICA",
+      "lang": "es-AR",
+      "themeColor": "#123C2C",
+      "backgroundColor": "#123C2C"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#123C2C",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 220
+        }
+      ],
+      "expo-sqlite",
+      "expo-sharing",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "NUTRICA usa la cámara para leer códigos de barras de productos y, si querés, sacar fotos de tus platos.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": true
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "NUTRICA accede a tus fotos solo si elegís una imagen para un alimento o un plato.",
+          "cameraPermission": "NUTRICA usa la cámara para sacar fotos de tus platos.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/notification-icon.png",
+          "color": "#123C2C",
+          "defaultChannel": "recordatorios",
+          "enableRemoteNotifications": false
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": { "enableMinifyInRelease": true, "enableShrinkResourcesInRelease": true }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true,
+      "baseUrl": "/nutrica"
+    }
+  }
+}
